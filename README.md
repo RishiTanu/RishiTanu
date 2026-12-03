@@ -1,5 +1,5 @@
 - Hi, I’m Rishikesh
-- Mobile Developer working on **Android**, **Flutter**, and **Kotlin Multiplatform (KMP)**.
+- Senior Android Developer working on **Android**, **Flutter**, and **Kotlin Multiplatform (KMP)**.
 - Open to collaborating on **Android** and **Flutter** open-source projects.
 - Interested in talking about **Android**, **Flutter**, **KMP**, **Backend**, **Firebase**, **System Design**, and **AI/ML**.
 - How to reach me: singhrishikesh500@gmail.com
